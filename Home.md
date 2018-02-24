@@ -1,1 +1,1 @@
-![images](https://ibb.co/doaHvx)Welcome to the images wiki!
+<a href="https://ibb.co/doaHvx"><img src="https://thumb.ibb.co/doaHvx/al_muhajirun.jpg" alt="al_muhajirun" border="0"></a>
